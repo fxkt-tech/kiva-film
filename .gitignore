@@ -1,0 +1,27 @@
+# Blender / 3D caches
+*.blend1
+*.blend2
+*.blend@
+*.blend[0-9]
+blendcache_*/
+__pycache__/
+*.py[cod]
+*.vdb.cache/
+
+# Renders / derived outputs (regenerate from scripts; keep deliverables only)
+renders/raw/
+renders/comp/
+renders/preview/
+*.log
+*.tmp
+
+# Local tooling
+.venv/
+.idea/
+.vscode/
+*.code-workspace
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store

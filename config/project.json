@@ -1,0 +1,37 @@
+{
+  "project": "kiva-film",
+  "style": "写实二次元（明日方舟：终末地气质）",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "aspect": "16:9",
+    "fps": 24,
+    "duration_seconds": 30,
+    "frame_start": 1,
+    "frame_end": 720
+  },
+  "render": {
+    "preview_engine": "BLENDER_EEVEE",
+    "final_engine": "CYCLES",
+    "cycles_device": "GPU",
+    "compute_device_type": "OPTIX",
+    "samples_test": 64,
+    "samples_final": 128,
+    "color_view_transform": "AgX",
+    "color_look": "AgX - Medium High Contrast"
+  },
+  "paths": {
+    "shots": "scenes/shots",
+    "assets": "assets",
+    "storyboards": "storyboards",
+    "raw_renders": "renders/raw",
+    "comp_renders": "renders/comp",
+    "preview_renders": "renders/preview",
+    "deliverables": "deliverables"
+  },
+  "test_scene": {
+    "shot": "test_lookdev",
+    "blend": "scenes/shots/test_lookdev.blend",
+    "test_frame": 1
+  }
+}
